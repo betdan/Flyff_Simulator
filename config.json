@@ -1,0 +1,839 @@
+{
+    "debug": false,
+    "programa": "",
+    "programaRM": "",
+    "esConRM": true,
+    "type": "Acrobat",
+    "recolectaManual": false,
+    "capturaMensaje": false,
+    "correo": {
+        "key":"",
+        "remitente":"",
+        "destinatario":""
+    },
+    "habilidades": {
+        "buffs": {
+            "1": "4",
+            "2": "3",
+            "3": "1",
+            "4": "c"
+        },
+        "buffs_Acrobat": {
+            "1": "3",
+            "2": "4"
+        },
+
+        "tiempos": {
+            "cambiar_ventana": 1.2,
+            "cambiar_ventana_2": 2,
+            "entre_buffs": 1.5,
+            "final_buffs": 1.5,
+            "post_locura": 0.5,
+            "post_curar": 0.5,
+            "post_volar": 0.5,
+            "buff_largo": 1.6
+        },
+        "teclas": {
+            "locura": "6",
+            "curar": "1",
+            "volar": "0",
+            "pot_mp": "9",
+            "stop_buff": "0"
+        }
+    },
+    "folder_images": "Images\\",
+    "folder_images_debug": "Debug\\",
+    "folder_images_vida": "Vida\\",
+    "folder_images_mob_rojos": "Rojos\\",
+    "folder_images_mob": "Mobs\\",
+    "folder_images_ataque": "Ataques\\",
+    "folder_images_partners": "Partners\\",
+    "images": {
+        "img_screenshot": "screenshot.png",
+        "img_screenshot_upd": "screenshot_upd.png",
+        "img_muerto": "Patron_Muerte.png",
+        "img_sin_mp": "Patron_Sin_MP.png",
+        "img_no_puedes_atacar": "Patron_No_Puedes_Atacar_2.png",
+        "img_no_puedes_atacar_otro_jugador": "Patron_No_Puedes_Atacar_Otro_Jugador.png",
+        "img_no_puede_usar_habilidad": "Patron_No_Puede_Usar_Habilidad.png",
+        "img_status": "Patron.png",
+        "img_partner": "Patron_partner.png",
+        "img_volando": "Patron_volando.png",
+        "img_desconectado": "Patron_Desconectado.png",
+        "img_mensaje": "Patron_Mensaje.png",
+        "images_vida": {
+            "img_vida_max": {
+                "Nombre": "Patron_Vida_Max.png",
+                "Estado": true
+            },"img_vida_99": {
+                "Nombre": "Patron_Vida_99.png",
+                "Estado": true
+            }
+        },
+        "images_mobs_rojos": {
+            "img_ataque_Pequeno": {
+                "Titulo": "Pequeño",
+                "Level": "1",
+                "Nombre": "Pequeno_2_Rojo.png",
+                "Estado": true,
+                "X": -25,
+                "Y": 40
+            },
+            "img_ataque_Capitan": {
+                "Titulo": "Capitan",
+                "Level": "1",
+                "Nombre": "Capitan_2_Rojo.png",
+                "Estado": true,
+                "X": -30,
+                "Y": 40
+            },
+            "img_ataque_Adulta": {
+                "Titulo": "Adulta",
+                "Level": "70",
+                "Nombre": "Adulta_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Encargada": {
+                "Titulo": "Encargada",
+                "Level": "40",
+                "Nombre": "Encargada_2_Rojo.png",
+                "Estado": false,
+                "X": -44,
+                "Y": 40
+            },
+            "img_ataque_Grumoso": {
+                "Titulo": "Grumoso",
+                "Level": "40",
+                "Nombre": "Grumoso_2_Rojo.png",
+                "Estado": false,
+                "X": -40,
+                "Y": 40
+            },
+            "img_ataque_Rancio": {
+                "Titulo": "Rancio",
+                "Level": "25",
+                "Nombre": "Rancio_2_Rojo.png",
+                "Estado": false,
+                "X": -30,
+                "Y": 40
+            },
+            "img_ataque_Glaphan": {
+                "Titulo": "Glaphan",
+                "Level": "95",
+                "Nombre": "Glaphan_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Gongury": {
+                "Titulo": "Gongury",
+                "Level": "90",
+                "Nombre": "Gongury_2_Rojo.png",
+                "Estado": true,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Luia": {
+                "Titulo": "Luia",
+                "Level": "92",
+                "Nombre": "Luia_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Antiquery": {
+                "Titulo": "Antiquery",
+                "Level": "89",
+                "Nombre": "Antiquery_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 30
+            },
+            "img_ataque_Iren": {
+                "Titulo": "Iren",
+                "Level": "82",
+                "Nombre": "Iren_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 30
+            },
+            "img_ataque_Carrierbomb": {
+                "Titulo": "Carrierbomb",
+                "Level": "73",
+                "Nombre": "Carrierbomb_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Boo": {
+                "Titulo": "Boo",
+                "Level": "72",
+                "Nombre": "Boo_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Greemong": {
+                "Titulo": "Greemong",
+                "Level": "71",
+                "Nombre": "Greemong_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Syliaca": {
+                "Titulo": "Syliaca",
+                "Level": "70",
+                "Nombre": "Syliaca_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Nautrepy": {
+                "Titulo": "Nautrepy",
+                "Level": "68",
+                "Nombre": "Nautrepy_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Crane_Machinery": {
+                "Titulo": "Crane Machinery",
+                "Level": "66",
+                "Nombre": "Crane_Machinery_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Garbagespider": {
+                "Titulo": "Garbagespider",
+                "Level": "64",
+                "Nombre": "Garbagespider_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Elderguard": {
+                "Titulo": "Elderguard",
+                "Level": "63",
+                "Nombre": "Elderguard_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Dump": {
+                "Titulo": "Dump",
+                "Level": "64",
+                "Nombre": "Dump_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Grrr": {
+                "Titulo": "Grrr",
+                "Level": "60",
+                "Nombre": "Grrr_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Volt": {
+                "Titulo": "Volt",
+                "Level": "62",
+                "Nombre": "Volt_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Driller": {
+                "Titulo": "Driller",
+                "Level": "60",
+                "Nombre": "Driller_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Nutty_Wheel": {
+                "Titulo": "Nutty Wheel",
+                "Level": "58",
+                "Nombre": "Nutty_Wheel_2_Rojo.png",
+                "Estado": false,
+                "X": -10,
+                "Y": 40
+            },
+            "img_ataque_Steel_Knight": {
+                "Titulo": "Steel_Knight",
+                "Level": "55",
+                "Nombre": "Steel_Knight_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Steam_Walker": {
+                "Titulo": "Steam Walker",
+                "Level": "53",
+                "Nombre": "Steam_Walker_2_Rojo.png",
+                "Estado": false,
+                "X": -10,
+                "Y": 40
+            },
+            "img_ataque_Leyena": {
+                "Titulo": "Leyena",
+                "Level": "51",
+                "Nombre": "Leyena_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Mago": {
+                "Titulo": "Mago",
+                "Level": "47",
+                "Nombre": "Mago_2_Rojo.png",
+                "Estado": false,
+                "X": -7,
+                "Y": 40
+            },
+            "img_ataque_Prankster": {
+                "Titulo": "Prankster",
+                "Level": "47",
+                "Nombre": "Prankster_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Basque": {
+                "Titulo": "Basque",
+                "Level": "45",
+                "Nombre": "Basque_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Cardpuppet": {
+                "Titulo": "Cardpuppet",
+                "Level": "40",
+                "Nombre": "Cardpuppet_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Dumb_Bull": {
+                "Titulo": "Dumb Bull",
+                "Level": "34",
+                "Nombre": "Dumb Bull_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Giggle_Box": {
+                "Titulo": "Giggle Box",
+                "Level": "31",
+                "Nombre": "Giggle Box_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Jack_Hammer": {
+                "Titulo": "Jack Hammer",
+                "Level": "29",
+                "Nombre": "Jack_Hammer_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Red Mantis": {
+                "Titulo": "Red Mantis",
+                "Level": "27",
+                "Nombre": "Red Mantis_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Mr.Pumpkin": {
+                "Titulo": "Mr.Pumpkin",
+                "Level": "25",
+                "Nombre": "Mr. Pumpkin_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Wagsaac": {
+                "Titulo": "Wagsaac",
+                "Level": "22",
+                "Nombre": "Wagsaac_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Bang": {
+                "Titulo": "Bang",
+                "Level": "20",
+                "Nombre": "Bang_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Lawolf": {
+                "Titulo": "Lawolf",
+                "Nombre": "Lawolf_2_Rojo.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Medumet": {
+                "Titulo": "Medumet",
+                "Level": "121",
+                "Nombre": "Medumet_2_Rojo.png",
+                "Estado": false,
+                "X": 20,
+                "Y": 40
+            },
+            "img_ataque_Yetti": {
+                "Titulo": "Yetti",
+                "Level": "125",
+                "Nombre": "Yetti_2_Rojo.png",
+                "Estado": false,
+                "X": 7,
+                "Y": 30
+            },
+            "img_ataque_Augu": {
+                "Titulo": "Augu",
+                "Level": "132",
+                "Nombre": "Augu_2_Rojo.png",
+                "Estado": false,
+                "X": 16,
+                "Y": 35
+            },
+            "img_ataque_Fantasma": {
+                "Titulo": "Fantasma del",
+                "Level": "135",
+                "Nombre": "Fantasma_2_Rojo.png",
+                "Estado": false,
+                "X": 70,
+                "Y": 45
+            },
+            "img_ataque_Mammoth": {
+                "Titulo": "Mammoth",
+                "Level": "137",
+                "Nombre": "Mammoth_2_Rojo.png",
+                "Estado": false,
+                "X": 30,
+                "Y": 45
+            },
+            "img_ataque_Atrox": {
+                "Titulo": "Atrox",
+                "Level": "142",
+                "Nombre": "Atrox_2_Rojo.png",
+                "Estado": false,
+                "X": 10,
+                "Y": 40
+            },
+            "img_ataque_Meral": {
+                "Titulo": "Meral",
+                "Level": "145",
+                "Nombre": "Meral_2_Rojo.png",
+                "Estado": false,
+                "X": 14,
+                "Y": 40
+            }
+        },
+        "images_mobs": {
+            "img_ataque_Pequeno": {
+                "Titulo": "Pequeño",
+                "Level": "1",
+                "Nombre": "Pequeno_2.png",
+                "Estado": true,
+                "X": -25,
+                "Y": 40
+            },
+            "img_ataque_Capitan": {
+                "Titulo": "Capitan",
+                "Level": "1",
+                "Nombre": "Capitan_2.png",
+                "Estado": true,
+                "X": -30,
+                "Y": 40
+            },
+            "img_ataque_Christmas": {
+                "Titulo": "Christmas",
+                "Level": "1",
+                "Nombre": "Christmas_Event_2.png",
+                "Estado": false,
+                "X": -0,
+                "Y": 30
+            },
+            "img_ataque_Adulta": {
+                "Titulo": "Adulta",
+                "Level": "70",
+                "Nombre": "Adulta_2.png",
+                "Estado": false,
+                "X": -40,
+                "Y": 40
+            },
+            "img_ataque_Encargada": {
+                "Titulo": "Encargada",
+                "Level": "40",
+                "Nombre": "Encargada_2.png",
+                "Estado": false,
+                "X": -44,
+                "Y": 40
+            },
+            "img_ataque_Grumoso": {
+                "Titulo": "Grumoso",
+                "Level": "40",
+                "Nombre": "Grumoso_2.png",
+                "Estado": false,
+                "X": -40,
+                "Y": 40
+            },
+            "img_ataque_Rancio": {
+                "Titulo": "Rancio",
+                "Level": "25",
+                "Nombre": "Rancio_2.png",
+                "Estado": false,
+                "X": -30,
+                "Y": 40
+            },
+            "img_ataque_Glaphan": {
+                "Titulo": "Glaphan",
+                "Level": "95",
+                "Nombre": "Glaphan_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Gongury": {
+                "Titulo": "Gongury",
+                "Level": "90",
+                "Nombre": "Gongury_2.png",
+                "Estado": true,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Luia": {
+                "Titulo": "Luia",
+                "Level": "92",
+                "Nombre": "Luia_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Antiquery": {
+                "Titulo": "Antiquery",
+                "Level": "89",
+                "Nombre": "Antiquery_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 30
+            },
+            "img_ataque_Iren": {
+                "Titulo": "Iren",
+                "Level": "82",
+                "Nombre": "Iren_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 30
+            },
+            "img_ataque_Carrierbomb": {
+                "Titulo": "Carrierbomb",
+                "Level": "73",
+                "Nombre": "Carrierbomb_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Boo": {
+                "Titulo": "Boo",
+                "Level": "72",
+                "Nombre": "Boo_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Greemong": {
+                "Titulo": "Greemong",
+                "Level": "71",
+                "Nombre": "Greemong_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Syliaca": {
+                "Titulo": "Syliaca",
+                "Level": "70",
+                "Nombre": "Syliaca_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Nautrepy": {
+                "Titulo": "Nautrepy",
+                "Level": "68",
+                "Nombre": "Nautrepy_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Crane_Machinery": {
+                "Titulo": "Crane Machinery",
+                "Level": "66",
+                "Nombre": "Crane_Machinery_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Garbagespider": {
+                "Titulo": "Garbagespider",
+                "Level": "64",
+                "Nombre": "Garbagespider_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Elderguard": {
+                "Titulo": "Elderguard",
+                "Level": "63",
+                "Nombre": "Elderguard_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Dump": {
+                "Titulo": "Dump",
+                "Level": "64",
+                "Nombre": "Dump_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Grrr": {
+                "Titulo": "Grrr",
+                "Level": "60",
+                "Nombre": "Grrr_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Volt": {
+                "Titulo": "Volt",
+                "Level": "62",
+                "Nombre": "Volt_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Driller": {
+                "Titulo": "Driller",
+                "Level": "60",
+                "Nombre": "Driller_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Nutty_Wheel": {
+                "Titulo": "Nutty Wheel",
+                "Level": "58",
+                "Nombre": "Nutty_Wheel_2.png",
+                "Estado": false,
+                "X": -10,
+                "Y": 40
+            },
+            "img_ataque_Steel_Knight": {
+                "Titulo": "Steel_Knight",
+                "Level": "55",
+                "Nombre": "Steel_Knight_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Steam_Walker": {
+                "Titulo": "Steam Walker",
+                "Level": "53",
+                "Nombre": "Steam_Walker_2.png",
+                "Estado": false,
+                "X": -10,
+                "Y": 40
+            },
+            "img_ataque_Leyena": {
+                "Titulo": "Leyena",
+                "Level": "51",
+                "Nombre": "Leyena_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Mago": {
+                "Titulo": "Mago",
+                "Level": "47",
+                "Nombre": "Mago_2.png",
+                "Estado": false,
+                "X": -7,
+                "Y": 40
+            },
+            "img_ataque_Prankster": {
+                "Titulo": "Prankster",
+                "Level": "47",
+                "Nombre": "Prankster_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Basque": {
+                "Titulo": "Basque",
+                "Level": "45",
+                "Nombre": "Basque_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Cardpuppet": {
+                "Titulo": "Cardpuppet",
+                "Level": "40",
+                "Nombre": "Cardpuppet_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Dumb_Bull": {
+                "Titulo": "Dumb Bull",
+                "Level": "34",
+                "Nombre": "Dumb Bull_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Giggle_Box": {
+                "Titulo": "Giggle Box",
+                "Level": "31",
+                "Nombre": "Giggle Box_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Jack_Hammer": {
+                "Titulo": "Jack Hammer",
+                "Level": "29",
+                "Nombre": "Jack_Hammer_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Red Mantis": {
+                "Titulo": "Red Mantis",
+                "Level": "27",
+                "Nombre": "Red Mantis_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Mr.Pumpkin": {
+                "Titulo": "Mr.Pumpkin",
+                "Level": "25",
+                "Nombre": "Mr. Pumpkin_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Wagsaac": {
+                "Titulo": "Wagsaac",
+                "Level": "22",
+                "Nombre": "Wagsaac_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Bang": {
+                "Titulo": "Bang",
+                "Level": "20",
+                "Nombre": "Bang_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Lawolf": {
+                "Titulo": "Lawolf",
+                "Nombre": "Lawolf_2.png",
+                "Estado": false,
+                "X": 0,
+                "Y": 40
+            },
+            "img_ataque_Medumet": {
+                "Titulo": "Medumet",
+                "Level": "121",
+                "Nombre": "Medumet_2.png",
+                "Estado": false,
+                "X": 20,
+                "Y": 40
+            },
+            "img_ataque_Yetti": {
+                "Titulo": "Yetti",
+                "Level": "125",
+                "Nombre": "Yetti_2.png",
+                "Estado": false,
+                "X": 7,
+                "Y": 30
+            },
+            "img_ataque_Augu": {
+                "Titulo": "Augu",
+                "Level": "132",
+                "Nombre": "Augu_2.png",
+                "Estado": false,
+                "X": 16,
+                "Y": 35
+            },
+            "img_ataque_Fantasma": {
+                "Titulo": "Fantasma del",
+                "Level": "135",
+                "Nombre": "Fantasma_2.png",
+                "Estado": false,
+                "X": 70,
+                "Y": 45
+            },
+            "img_ataque_Mammoth": {
+                "Titulo": "Mammoth",
+                "Level": "137",
+                "Nombre": "Mammoth_2.png",
+                "Estado": false,
+                "X": 30,
+                "Y": 45
+            },
+            "img_ataque_Atrox": {
+                "Titulo": "Atrox",
+                "Level": "142",
+                "Nombre": "Atrox_2.png",
+                "Estado": false,
+                "X": 10,
+                "Y": 40
+            },
+            "img_ataque_Meral": {
+                "Titulo": "Meral",
+                "Level": "145",
+                "Nombre": "Meral_2.png",
+                "Estado": false,
+                "X": 14,
+                "Y": 40
+            }
+        },
+        "images_patron_ataque": {
+            "img_patron_generico": {
+                "Nombre": "Patron_ataque_generico.png",
+                "Estado": true
+            },"img_patron_generico_2": {
+                "Nombre": "Patron_ataque_generico_2.png",
+                "Estado": true
+            }
+        },
+        "images_patron_partners": {
+            "img_patron_partner_BP": {
+                "Nombre": "Patron_partner_BP.png",
+                "Estado": true
+            },
+            "img_patron_partner_RM": {
+                "Nombre": "Patron_partner_RM.png",
+                "Estado": true
+            }
+        }
+    }
+}
